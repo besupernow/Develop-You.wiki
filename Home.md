@@ -1,4 +1,4 @@
-# Welcome to the Develop-You!
+# Welcome to Develop-You!
 
 ***
 
