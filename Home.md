@@ -1,7 +1,7 @@
 # Welcome to Develop-You!
 
 ***
-![logo](file:///C:/Users/marshall.brysont/Downloads/logo.png)
+
 
 > Made by You!
 
